@@ -1,0 +1,82 @@
+.section2 {
+    width: 1350px;
+    height: 110vh;
+    margin: auto;
+    margin-top: 50px;
+    padding-top: 100px;
+    display: flex;
+    flex-direction: column;
+    padding: 80px 40px;
+    gap: 80px;
+    background: #E8EFEA;
+}
+
+.sec2_textos {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+
+    & h3 {
+        color: #165C44;
+        font-size: 20px;
+        font-weight: 600;
+        letter-spacing: 4px;
+        text-transform: uppercase;
+    }
+
+    & h2 {
+        color: #000;
+        font-family: Bitter;
+        font-size: 30px;
+        font-weight: 700;
+    }
+
+    & p {
+        color: rgba(0, 0, 0, 0.50);
+        font-size: 18px;
+        font-weight: 400;
+    }
+}
+
+.container_cards {
+    display: flex;
+    width: 1260px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 38px;
+
+    .card {
+        width: 300px;
+        padding: 12px 12px 20px 12px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 10px;
+        border-radius: 20px;
+        background: #fafafa;
+
+        & h3 {
+            color: #000;
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        & p {
+            width: 255px;
+            text-align: justify;
+            color: rgba(0, 0, 0, 0.60);
+            font-weight: 400;
+        }
+    }
+
+    & .img_veterinarios {
+        width: 99%;
+        margin: auto;
+        border-radius: 20px;
+    }
+}
+
+.container_cards .card { transition: transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s ease; }
+.container_cards .card:hover { transform: translateY(-10px); box-shadow: 0 18px 38px rgba(22,92,68,.13); }

@@ -1,0 +1,62 @@
+.header {
+    width: 1350px;
+    padding: 23px 40px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+    border-bottom: 2px solid rgba(153, 207, 189, 0.40);
+}
+
+.header .logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    & img {
+        width: 44px;
+        height: 44px;
+    }
+
+    & h2 {
+        color: #165C44;
+        font-size: 16px;
+        font-weight: 600;
+    }
+}
+
+.header .navbar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    & a {
+        width: 81px;
+        height: 27px;
+        color: #165C44;
+        text-align: center;
+        font-size: 16px;
+        font-weight: 600;
+    }
+}
+
+.header .button{
+    font-size: 16px;
+    color: #FFF;
+    border-radius: 50px;
+    background: #165C44;
+    padding: 10px 15px;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+& .button:hover{
+        background-color: #09281E;
+    }
+
+.header .navbar a { position: relative; transition: color .25s ease; }
+.header .navbar a::after { content: ''; position: absolute; left: 50%; bottom: -6px; width: 0; height: 2px; background: #229c7c; transition: width .25s ease, left .25s ease; }
+.header .navbar a:hover { color: #229c7c; }
+.header .navbar a:hover::after { width: 100%; left: 0; }
+.header .button:hover { transform: translateY(-3px); box-shadow: 0 10px 22px rgba(22,92,68,.2); }
