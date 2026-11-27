@@ -77,3 +77,25 @@ body { overflow-x: hidden; }
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   [data-reveal] { opacity: 1; transform: none; }
 }
+
+/* Base responsiva: evita larguras fixas e overflow em telas menores */
+img { max-width: 100%; }
+section, footer { scroll-margin-top: 24px; }
+
+@media (max-width: 1200px) {
+  .app-shell { width: 100%; }
+}
+
+@media (max-width: 1024px) {
+  .app-shell { overflow: clip; }
+  .header, .container, .section2, .section3, .section4, .footer {
+    width: 100% !important;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 760px) {
+  [data-reveal] { transform: translate3d(0, 20px, 0); }
+  [data-reveal="left"], [data-reveal="right"] { transform: translate3d(0, 20px, 0); }
+  .container_cards .card:hover, .sec3_cards .card:hover, .cards_sec5 .card:hover { transform: none; }
+}

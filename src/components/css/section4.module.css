@@ -87,3 +87,24 @@
 
 .cards_sec5 .card { transition: transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s ease; }
 .cards_sec5 .card:hover { transform: translateY(-7px); box-shadow: -5px 0 0 #165C44, 0 18px 35px rgba(0,0,0,.08); }
+
+@media (max-width: 1200px) {
+    .section4 { width: 100%; height: auto; padding: 60px 5%; gap: 34px; }
+    .textos_sec4 { gap: 24px; }
+    .textos_sec4 .text_left { flex: 1; }
+    .textos_sec4 p { width: min(38%, 404px); }
+    .cards_sec5 { gap: 22px; }
+    .cards_sec5 .card { width: 50%; }
+}
+
+@media (max-width: 760px) {
+    .section4 { padding: 52px 22px 64px; gap: 26px; }
+    .textos_sec4 { flex-direction: column; align-items: flex-start; gap: 12px; }
+    .textos_sec4 h3 { font-size: 13px; letter-spacing: 2.5px; }
+    .textos_sec4 h2 { font-size: clamp(25px, 6.5vw, 31px); line-height: 1.2; }
+    .textos_sec4 p { width: 100%; font-size: 14px; line-height: 1.7; }
+    .cards_sec5 { flex-direction: column; align-items: stretch; gap: 18px; }
+    .cards_sec5 .card { width: 100%; padding: 20px; gap: 12px; }
+    .cards_sec5 p { font-size: 14px; line-height: 1.7; }
+    .cards_sec5 span { font-size: 13px; }
+}

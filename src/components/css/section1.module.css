@@ -158,3 +158,49 @@
 .container .div_esquerda .links .link2:hover { transform: translateX(4px); }
 .container .div_direita > img { animation: petcareFloat 6s ease-in-out 1s infinite; transform-origin: center; }
 @keyframes petcareFloat { 0%,100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-12px) rotate(.35deg); } }
+
+@media (max-width: 1200px) {
+    .container {
+        width: 100%;
+        min-height: 650px;
+        height: auto;
+        padding: 70px 5%;
+        gap: 35px;
+    }
+    .container .div_esquerda { width: 52%; }
+    .container .div_esquerda .textos h1 { font-size: clamp(34px, 4vw, 42px); }
+    .container .div_direita { width: 44%; height: auto; }
+    .container .div_direita > img { width: 100%; height: auto; object-fit: contain; }
+    .container .div_direita .card { left: -25px; bottom: -12px; }
+}
+
+@media (max-width: 760px) {
+    .container {
+        min-height: 0;
+        padding: 54px 22px 76px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 42px;
+    }
+    .container .div_esquerda { width: 100%; gap: 24px; }
+    .container .div_esquerda .textos { gap: 14px; }
+    .container .div_esquerda .textos h3 { font-size: 13px; letter-spacing: 2.5px; }
+    .container .div_esquerda .textos h1 { font-size: clamp(32px, 8.5vw, 42px); line-height: 1.13; }
+    .container .div_esquerda .textos p { font-size: 15px; line-height: 1.75; }
+    .container .div_esquerda .links { width: 100%; flex-wrap: wrap; gap: 17px; }
+    .container .div_esquerda .links .link1 { justify-content: center; padding: 15px 22px; font-size: 15px; }
+    .container .div_esquerda .links .link2 { font-size: 14px; }
+    .container .div_esquerda .frase { padding-left: 0; }
+    .container .div_esquerda .frase p { font-size: 13px; }
+    .container .div_direita { width: min(100%, 460px); height: auto; margin: 0 auto; padding-bottom: 18px; }
+    .container .div_direita > img { width: 100%; max-height: 430px; object-fit: contain; }
+    .container .div_direita .card { width: min(290px, 88%); left: 50%; bottom: 0; transform: translateX(-50%); padding: 9px 0; }
+    .container .div_direita .card img { width: 42px; height: 42px; }
+    .container .div_direita .card .texto_card h4,
+    .container .div_direita .card .texto_card p { font-size: 13px; }
+}
+
+@media (max-width: 380px) {
+    .container { padding-inline: 18px; }
+    .container .div_esquerda .links { align-items: flex-start; flex-direction: column; }
+}
